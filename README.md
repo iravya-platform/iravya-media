@@ -1,2 +1,2 @@
 # iravya-media
-Public image hosting for IRAVYA Enterprise Instagram posts
+Public images for Instagram posts.
